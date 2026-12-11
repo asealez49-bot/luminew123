@@ -5,16 +5,22 @@ on:
     branches:
       - stable
       - dev
+      - main
+      - master
   pull_request:
     branches:
       - stable
       - dev
+      - main
+      - master
+  workflow_dispatch: # ★ Позволяет запускать сборку вручную кнопкой на GitHub ★
 
 jobs:
   build:
     runs-on: ubuntu-latest
 
     env:
+      # Если ветка dev, то это девелоперская сборка
       DEVELOPMENT: ${{ github.ref_name == 'dev' }}
 
     steps:
