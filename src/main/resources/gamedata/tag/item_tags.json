@@ -1331,7 +1331,7 @@
     "minecraft:wooden_spear",
     "minecraft:wooden_sword"
   ],
-  "minecraft:wool": [
+    "minecraft:wool": [
     "minecraft:black_wool",
     "minecraft:blue_wool",
     "minecraft:brown_wool",
@@ -1348,5 +1348,22 @@
     "minecraft:red_wool",
     "minecraft:white_wool",
     "minecraft:yellow_wool"
+  ],
+  "minecraft:is_pickaxe_item_destructible": [
+    "minecraft:stone",
+    "minecraft:cobblestone",
+    "minecraft:coal_ore",
+    "minecraft:iron_ore",
+    "minecraft:copper_ore",
+    "minecraft:gold_ore",
+    "minecraft:redstone_ore",
+    "minecraft:emerald_ore",
+    "minecraft:diamond_ore",
+    "minecraft:lapis_ore",
+    "minecraft:netherrack",
+    "minecraft:iron_block",
+    "minecraft:gold_block",
+    "minecraft:diamond_block",
+    "minecraft:emerald_block"
   ]
 }
