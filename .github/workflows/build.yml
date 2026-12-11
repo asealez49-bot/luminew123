@@ -13,7 +13,7 @@ on:
       - dev
       - main
       - master
-  workflow_dispatch: # Позволяет запускать сборку вручную
+  workflow_dispatch: # Позволяет запускать сборку вручную кнопкой на GitHub
 
 jobs:
   build:
@@ -45,7 +45,6 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-gradle-
 
-      # ★ ИСПРАВЛЕНО: Используем shadowJar вместо build ★
       - name: Build with Gradle (shadowJar)
         run: ./gradlew shadowJar
 
@@ -56,9 +55,9 @@ jobs:
           SAFE_REF_NAME="${REF_NAME//\//-}"
           echo "name=lumi-$SAFE_REF_NAME" >> $GITHUB_OUTPUT
 
-      # ★ ИСПРАВЛЕНО: Ищем именно shaded (полный) jar ★
+      # ★ ИСПРАВЛЕНО: Теперь загружаем ВСЕ .jar из папки build/libs ★
       - name: Upload build artifacts
         uses: actions/upload-artifact@v4
         with:
           name: ${{ steps.artifact_name.outputs.name }}
-          path: 'build/libs/*-shaded.jar'
+          path: 'build/libs/*.jar'
