@@ -887,6 +887,14 @@
     "minecraft:verdant_froglight",
     "minecraft:wet_sponge"
   ],
+  "minecraft:sulfur_cube_archetype_cold": [
+  "minecraft:blue_ice",
+  "minecraft:packed_ice",
+  "minecraft:ice",
+  "minecraft:snow",
+  "minecraft:snow_block",
+  "minecraft:powder_snow"
+],
   "minecraft:sulfur_cube_archetype_fast_sliding": [
     "minecraft:blue_ice",
     "minecraft:packed_ice",
